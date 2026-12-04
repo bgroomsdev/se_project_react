@@ -14,6 +14,9 @@ WTWR is a weather-based clothing recommendation app. It fetches live weather dat
 - Live weather data pulled from the OpenWeather API
 - Clothing recommendations filtered by temperature and conditions
 - Weather card that updates based on current weather type and time of day
+- User sign up and sign in with a back end API
+- User profile page showing the clothing items you added
+- Like and unlike items, with liked cards saved to your account
 - Add and preview clothing items through clean, intuitive modals
 - Form validation to ensure clothing items are added correctly
 
