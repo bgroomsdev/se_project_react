@@ -29,15 +29,15 @@ WTWR is a weather-based clothing recommendation app. It fetches live weather dat
 
 ### Main Page
 
-![Main Page](./screenshots/Updated%20Main%20Page.png)
+![Main Page](<./screenshots/MainPage(WTWR).png>)
 
-### Add Clothes Modal
+### User Profile
 
-![Add Clothes Modal](./screenshots/Add%20Clothes%20Modal.png)
+![User Profile](<./screenshots/UserProfile(WTWR).png>)
 
-### Item Preview
+### Add Clothing Modal
 
-![Item Preview Modal](./screenshots/Updated%20Item%20Preview%20Modal.png)
+![Add Clothing Modal](<./screenshots/AddClothingModal(WTWR).png>)
 
 ## Links
 
