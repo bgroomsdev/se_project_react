@@ -1,5 +1,10 @@
 # WTWR (What to Wear?)
 
+## Live Site
+
+- [Deployed Demo](https://wtwrsub.okzk.com)
+- Check out [this video](https://drive.google.com/file/d/1rZ5nxyNI6x0MeCJlDNS0tfWHAizL1mUp/view?usp=sharing), where I describe my project and some challenges I faced while building it!
+
 ## About
 
 WTWR is a weather-based clothing recommendation app. It fetches live weather data for your location and suggests clothing items suited to the current conditions, taking the guesswork out of getting dressed.
@@ -34,15 +39,8 @@ WTWR is a weather-based clothing recommendation app. It fetches live weather dat
 
 ![Item Preview Modal](./screenshots/Updated%20Item%20Preview%20Modal.png)
 
-## Project Pitch Video
-
-Check out [this video](https://drive.google.com/file/d/1rZ5nxyNI6x0MeCJlDNS0tfWHAizL1mUp/view?usp=sharing), where I describe my project and some challenges I faced while building it!
-
 ## Links
 
 - [Figma Design](https://www.figma.com/file/DTojSwldenF9UPKQZd6RRb/Sprint-10%3A-WTWR)
-- [Deployed Project](https://bgroomsdev.github.io/se_project_react/)
-
-## Backend
-
-The back-end for this project is here: https://github.com/bgroomsdev/se_project_express
+- [Back end repository](https://github.com/bgroomsdev/se_project_express)
+- Back end API: https://api.wtwrsub.okzk.com
